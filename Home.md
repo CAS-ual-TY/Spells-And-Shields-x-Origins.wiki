@@ -10,8 +10,8 @@ Short guide on how to use this mod until I make a proper wiki for Spells & Shiel
 
 ```json
 {
-	"type": "spells_and_shields_x_origins:origin",
-	"origin": "origins:feline"
+  "type": "spells_and_shields_x_origins:origin",
+  "origin": "origins:feline"
 }
 ```
 
@@ -24,9 +24,9 @@ Short guide on how to use this mod until I make a proper wiki for Spells & Shiel
 
 ```json
 {
-	"type": "spells_and_shields_x_origins:origin_layer",
-	"layer": "elemental_origins:element",
-	"origin": "elemental_origins:fire"
+  "type": "spells_and_shields_x_origins:origin_layer",
+  "layer": "elemental_origins:element",
+  "origin": "elemental_origins:fire"
 }
 ```
 
