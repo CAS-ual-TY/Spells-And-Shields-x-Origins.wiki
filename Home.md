@@ -1,4 +1,4 @@
-**Spells & Shields: The Power of Origins**
+# Spells & Shields: The Power of Origins
 
 Short guide on how to use this mod until I make a proper wiki for Spells & Shields. Open the config and generate the spell trees and load from them from files (dont just add the default ones). Open one and go to the requirements of learning a spell. Here you can now add the following new types:
 
