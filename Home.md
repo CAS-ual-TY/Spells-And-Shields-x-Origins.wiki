@@ -17,8 +17,8 @@ Short guide on how to use this mod until I make a proper wiki for Spells & Shiel
 ```
 
 **Elements:**
-- `type`: "spells_and_shields_x_origins:origin" is required (do not change)
-- `origin`: The desired origin the player must have to learn this spell
+- `type`: `"spells_and_shields_x_origins:origin"` (do not change).
+- `origin`: The desired origin the player must have to learn this spell.
 
 **Example:**
 ```jsonc
@@ -42,9 +42,9 @@ Short guide on how to use this mod until I make a proper wiki for Spells & Shiel
 ```
 
 **Elements:**
-- `type`: "spells_and_shields_x_origins:origin_layer" is required (do not change)
-- `layer`: The origin layer to check
-- `origin`: The origin that must be on said layer
+- `type`: `"spells_and_shields_x_origins:origin_layer"` (do not change).
+- `layer`: The origin layer to check.
+- `origin`: The origin that must be on said layer.
 
 **Example:**
 ```jsonc
