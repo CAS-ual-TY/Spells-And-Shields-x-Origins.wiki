@@ -8,28 +8,49 @@ Short guide on how to use this mod until I make a proper wiki for Spells & Shiel
 
 **Require a player to have a specific origin (on any origin layer):**
 
-```json
+**Format:**
+```jsonc
+{
+  "type": "spells_and_shields_x_origins:origin",
+  "origin": "<Origin ID>"
+}
+```
+
+**Elements:**
+- `type`: "spells_and_shields_x_origins:origin" is required (do not change)
+- `origin`: The desired origin the player must have to learn this spell
+
+**Example:**
+```jsonc
 {
   "type": "spells_and_shields_x_origins:origin",
   "origin": "origins:feline"
 }
 ```
 
-- `type`: "spells_and_shields_x_origins:origin" is required (do not change)
-- `origin`: The desired origin the player must have to learn this spell
-
 ### Origin Layer
 
 **Require a player to have a specific origin on a specific origin layer:**
 
-```json
+**Format:**
+```jsonc
+{
+  "type": "spells_and_shields_x_origins:origin_layer",
+  "layer": "<Layer ID>",
+  "origin": "<Origin ID>"
+}
+```
+
+**Elements:**
+- `type`: "spells_and_shields_x_origins:origin_layer" is required (do not change)
+- `layer`: The origin layer to check
+- `origin`: The origin that must be on said layer
+
+**Example:**
+```jsonc
 {
   "type": "spells_and_shields_x_origins:origin_layer",
   "layer": "elemental_origins:element",
   "origin": "elemental_origins:fire"
 }
 ```
-
-- `type`: "spells_and_shields_x_origins:origin_layer" is required (do not change)
-- `layer`: The origin layer to check
-- `origin`: The origin that must be on said layer
