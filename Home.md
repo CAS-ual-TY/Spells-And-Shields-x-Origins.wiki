@@ -18,7 +18,7 @@ Short guide on how to use this mod until I make a proper wiki for Spells & Shiel
 
 **Elements:**
 - `type`: `"spells_and_shields_x_origins:origin"` (do not change).
-- `origin`: The desired origin the player must have to learn this spell.
+- `origin`: The origin the player must have to be able to learn this spell.
 
 **Example:**
 ```jsonc
