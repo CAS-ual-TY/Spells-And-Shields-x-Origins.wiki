@@ -54,3 +54,18 @@ Short guide on how to use this mod until I make a proper wiki for Spells & Shiel
   "origin": "elemental_origins:fire"
 }
 ```
+
+## Change Maximum Mana
+
+You can change the maximum mana attribute using powers. Here is an example to take it away completely (adjust the `value` and `operation` - see the Origins wiki):
+```jsonc
+{
+  "type": "origins:attribute",
+  "modifier": {
+    "name": "No Mana",
+    "attribute": "spells_and_shields:generic.max_mana",
+    "operation": "multiply_total",
+    "value": -1
+  }
+}
+```
